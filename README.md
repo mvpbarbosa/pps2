@@ -4,12 +4,11 @@ Simulador em TypeScript que evidencia que o Vasco da Gama é maior que o Flameng
 
 ## Integrantes
 
-- Substitua pelo nome do integrante 1 (Matrícula)
-- Substitua pelo nome do integrante 2 (Matrícula)
+- Marcos Vinicius Pereira Barbosa De Araujo (Matrícula - 202310207615)
+- Marianna Ghisi Bueno (Matrícula - 202110806275)
 
 ## Vídeo
 
-- [Adicione aqui o link do vídeo de apresentação](https://exemplo.com)
 
 ## Como executar
 
